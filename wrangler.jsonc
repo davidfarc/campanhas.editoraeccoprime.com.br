@@ -10,6 +10,9 @@
   // So o SPOTTER_TOKEN e secret.
   "vars": {
     "SPOTTER_FUNNEL_NAME": "Editora Eccoprime Site Educativo",
+    // Pre-vendedora responsavel por todos os leads do site.
+    // Sem isso o Spotter sorteia um SDR a cada lead.
+    "SPOTTER_SDR_EMAIL": "atendimento2@editoraeccoprime.com.br",
     // Cada formulario entra na sua propria etapa.
     "SPOTTER_STAGES": {
       "aula-experimental": "Entrada Aula Experimental",
