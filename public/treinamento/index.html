@@ -99,7 +99,7 @@ button[disabled]{opacity:.7;cursor:wait}
 
       <div id="blocoOk" hidden>
         <h2>Treinamento liberado</h2>
-        <p class="sub">O vídeo já está disponível logo abaixo. Se preferir, assista direto no YouTube.</p>
+        <p class="sub">O vídeo já está disponível logo abaixo.</p>
         <a class="botao" href="#video" style="display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:8px;background:var(--verde);color:var(--marfim);text-decoration:none;font-weight:700">Ir para o vídeo</a>
       </div>
     </div>
@@ -117,7 +117,6 @@ button[disabled]{opacity:.7;cursor:wait}
 .trava .cad{width:52px;height:52px;margin:0 auto;border:2px solid var(--dourado);border-radius:12px;position:relative}
 .trava .cad::before{content:"";position:absolute;left:12px;top:-16px;width:24px;height:22px;border:2px solid var(--dourado);border-bottom:0;border-radius:14px 14px 0 0}
 .trava a{color:var(--dourado);font-weight:700}
-.link-yt{display:inline-block;margin-top:14px;color:var(--verde);font-weight:500}
 </style>
 <section class="video" id="video">
   <div class="in">
@@ -130,7 +129,6 @@ button[disabled]{opacity:.7;cursor:wait}
         <a href="#cadastro">Ir para o cadastro</a>
       </div>
     </div>
-    <a class="link-yt" id="linkYt" href="https://youtu.be/z4bvQEOv9To" target="_blank" rel="noopener" hidden>Abrir no YouTube</a>
   </div>
 </section>
 
@@ -159,7 +157,6 @@ footer .in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 3
   const liberar = (rolar) => {
     const p = document.getElementById("player");
     p.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + VIDEO_ID + '?rel=0&modestbranding=1" title="Treinamento do Sistema de Ensino Eccoprime" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
-    document.getElementById("linkYt").hidden = false;
     document.getElementById("blocoForm").hidden = true;
     document.getElementById("blocoOk").hidden = false;
     if (rolar) document.getElementById("video").scrollIntoView({behavior: "smooth"});
