@@ -10,3 +10,7 @@
 
 /apresentacao-material/assistir/
   X-Robots-Tag: noindex, nofollow
+
+# Treinamento das escolas parceiras: não é página de captação, fica fora do Google.
+/treinamento/
+  X-Robots-Tag: noindex, nofollow
